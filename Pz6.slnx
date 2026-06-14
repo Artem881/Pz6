@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DynamicMathTest/DynamicMathTest.vcxproj" Id="a26eba1d-8888-4327-b68f-0a03de4bf7cb" />
+  <Project Path="Math64Dll/Math64Dll.vcxproj" Id="d5aae0d5-e5d9-434f-980e-b09e84b85e55" />
+  <Project Path="StaticMathTest/StaticMathTest.vcxproj" Id="d1324e64-d60d-4a28-89d9-2158fc729bcb" />
+</Solution>

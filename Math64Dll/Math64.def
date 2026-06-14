@@ -1,0 +1,6 @@
+LIBRARY Math64Dll
+EXPORTS
+    SafeAdd
+    SafeSub
+    SafeMul
+    SafeDiv
